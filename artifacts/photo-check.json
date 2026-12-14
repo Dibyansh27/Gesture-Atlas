@@ -1,0 +1,54 @@
+{
+  "source": "https://storage.googleapis.com/mediapipe-tasks/gesture_recognizer/rps_data_sample.zip",
+  "sha256": "869156b6e40854d508b016c0da22b7899f08d3cefb115c4de0d12a07b7a3afd6",
+  "mapping": {
+    "rock": "fist",
+    "paper": "palm",
+    "scissors": "peace"
+  },
+  "images": 375,
+  "correct": 159,
+  "top1_including_misses_and_abstentions": 0.424,
+  "no_hand": 16,
+  "uncertain": 154,
+  "predictions_by_truth": {
+    "fist": {
+      "no_gesture": 21,
+      "uncertain": 74,
+      "fist": 14,
+      "no_hand": 16
+    },
+    "palm": {
+      "palm": 93,
+      "no_gesture": 25,
+      "uncertain": 7
+    },
+    "peace": {
+      "peace": 52,
+      "uncertain": 73
+    }
+  },
+  "mediapipe_default_reference": {
+    "task_sha256": "97952348cf6a6a4915c2ea1496b4b37ebabc50cbbf80571435643c455f2b0482",
+    "correct": 47,
+    "top1_including_misses": 0.12533333333333332,
+    "predictions_by_truth": {
+      "fist": {
+        "None": 93,
+        "no_hand": 16,
+        "Thumb_Up": 2,
+        "fist": 9,
+        "Thumb_Down": 5
+      },
+      "palm": {
+        "None": 110,
+        "palm": 15
+      },
+      "peace": {
+        "None": 98,
+        "peace": 23,
+        "Pointing_Up": 4
+      }
+    }
+  }
+}

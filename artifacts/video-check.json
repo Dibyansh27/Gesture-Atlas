@@ -1,0 +1,39 @@
+{
+  "fixture": "Three MediaPipe still photos held for 2 s each, with 1 s blank gaps.",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "wall_seconds": 4.7754,
+  "observations": 54,
+  "matches_fixture_label": 54,
+  "expected_events": [
+    "peace",
+    "one",
+    "like"
+  ],
+  "detected_events": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "label": "peace",
+      "mean_score": 0.9970743027211562,
+      "samples": 12,
+      "track": "hand"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "label": "one",
+      "mean_score": 0.9914354520132381,
+      "samples": 12,
+      "track": "hand"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "label": "like",
+      "mean_score": 0.8910107362997172,
+      "samples": 12,
+      "track": "hand"
+    }
+  ]
+}

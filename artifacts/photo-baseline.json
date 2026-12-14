@@ -1,0 +1,32 @@
+{
+  "source": "https://storage.googleapis.com/mediapipe-tasks/gesture_recognizer/rps_data_sample.zip",
+  "sha256": "869156b6e40854d508b016c0da22b7899f08d3cefb115c4de0d12a07b7a3afd6",
+  "mapping": {
+    "rock": "fist",
+    "paper": "palm",
+    "scissors": "peace"
+  },
+  "images": 375,
+  "correct": 10,
+  "top1_including_misses_and_abstentions": 0.02666666666666667,
+  "no_hand": 16,
+  "uncertain": 270,
+  "predictions_by_truth": {
+    "fist": {
+      "uncertain": 74,
+      "no_gesture": 35,
+      "no_hand": 16
+    },
+    "palm": {
+      "call": 18,
+      "uncertain": 80,
+      "no_gesture": 20,
+      "palm": 7
+    },
+    "peace": {
+      "uncertain": 116,
+      "no_gesture": 6,
+      "peace": 3
+    }
+  }
+}

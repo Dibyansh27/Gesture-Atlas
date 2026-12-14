@@ -1,0 +1,117 @@
+{
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "queries": 22,
+  "top1_with_abstention": 0.9090909090909091,
+  "cases": [
+    {
+      "query": "Show me the flat hand",
+      "expected": "palm",
+      "retrieved": "one"
+    },
+    {
+      "query": "When are all five fingers open?",
+      "expected": "palm",
+      "retrieved": "palm"
+    },
+    {
+      "query": "Find the balled up hand",
+      "expected": "fist",
+      "retrieved": "fist"
+    },
+    {
+      "query": "When are all fingers clenched?",
+      "expected": "fist",
+      "retrieved": "fist"
+    },
+    {
+      "query": "A V made with two fingers",
+      "expected": "peace",
+      "retrieved": "peace"
+    },
+    {
+      "query": "Find the victory gesture",
+      "expected": "peace",
+      "retrieved": "peace"
+    },
+    {
+      "query": "A thumb pointing to the ceiling",
+      "expected": "like",
+      "retrieved": "dislike"
+    },
+    {
+      "query": "Find the thumbs-up moment",
+      "expected": "like",
+      "retrieved": "like"
+    },
+    {
+      "query": "When was the thumb facing the ground?",
+      "expected": "dislike",
+      "retrieved": "dislike"
+    },
+    {
+      "query": "Find the thumbs-down sign",
+      "expected": "dislike",
+      "retrieved": "dislike"
+    },
+    {
+      "query": "Only the forefinger is up",
+      "expected": "one",
+      "retrieved": "one"
+    },
+    {
+      "query": "Pointing upward with the index finger",
+      "expected": "one",
+      "retrieved": "one"
+    },
+    {
+      "query": "Where is the telephone gesture?",
+      "expected": "call",
+      "retrieved": "call"
+    },
+    {
+      "query": "A hand shaped like a phone",
+      "expected": "call",
+      "retrieved": "call"
+    },
+    {
+      "query": "Find a ring formed by two fingers",
+      "expected": "ok",
+      "retrieved": "ok"
+    },
+    {
+      "query": "The okay symbol",
+      "expected": "ok",
+      "retrieved": "ok"
+    },
+    {
+      "query": "Lifting the left arm",
+      "expected": "left_raised",
+      "retrieved": "left_raised"
+    },
+    {
+      "query": "Left hand held above shoulder level",
+      "expected": "left_raised",
+      "retrieved": "left_raised"
+    },
+    {
+      "query": "Lifting the right arm",
+      "expected": "right_raised",
+      "retrieved": "right_raised"
+    },
+    {
+      "query": "Right hand held above shoulder level",
+      "expected": "right_raised",
+      "retrieved": "right_raised"
+    },
+    {
+      "query": "Two arms in the air",
+      "expected": "both_raised",
+      "retrieved": "both_raised"
+    },
+    {
+      "query": "When were both hands held up high?",
+      "expected": "both_raised",
+      "retrieved": "both_raised"
+    }
+  ]
+}

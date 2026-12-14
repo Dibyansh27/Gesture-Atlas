@@ -1,0 +1,14 @@
+# Python 3.11. MediaPipe 0.10.21 includes the Solutions APIs and model weights.
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+# MediaPipe declares JAX without an upper bound. These wheels support NumPy 1.x.
+jax==0.6.2
+jaxlib==0.6.2
+streamlit==1.46.0
+pandas==2.3.0
+pyarrow==20.0.0
+Pillow>=10.2,<12
+onnxruntime==1.22.1
+tokenizers==0.21.4
+huggingface-hub==0.33.4

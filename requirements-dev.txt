@@ -1,0 +1,6 @@
+-r requirements.txt
+scikit-learn==1.7.0
+scipy==1.16.0
+threadpoolctl==3.6.0
+pytest>=8,<9
+seaborn>=0.13,<0.14
